@@ -1,0 +1,21 @@
+output_dir: "./test_imgs/"
+
+camera:
+  controls:
+    AfMode: 0
+    LensPosition: 4 # was 32
+    ExposureTime: 8000000  # Exposure time in microseconds
+    AnalogueGain: 1.0
+    AeEnable: False
+    AwbEnable: False
+  filetype: "fits"
+  stream: "main"
+  
+
+
+# output_dir: "./test_imgs/"
+# controls:
+#   AfMode: "Auto"
+#   AfTrigger: 0
+  #LensPosition: 0 # was 32
+  #ExposureTime: 4000  # Exposure time in microseconds

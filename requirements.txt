@@ -1,0 +1,10 @@
+numpy
+scipy
+astropy
+tqdm
+photutils
+picamera2
+matplotlib
+typer
+adafruit-circuitpython-servokit
+omegaconf
